@@ -91,11 +91,13 @@ permalink: /professional_activities/
     <li>Georgian Mathematical Journal</li>
     <li>International Journal of Differential Equations</li>
     <li>Integral Transforms and Special Functions</li>
+    <li>Inverse Prroblems</li>
     <li>Journal of Mathematics</li>
     <li>Journal of Mathematical Physics</li>
     <li>Journal of Nonlinear Mathematical Physics</li>
     <li>Journal of Advances in Mathematics</li>
     <li>Journal of Advances in Mathematics and Computer Science</li>
+    <li>Journal of Applied Analysis</li>
     <li>Journal of Inequalities and Applications</li>
     <li>Journal of Nonlinear Functional Analysis</li>
     <li>Journal of Elliptic and Parabolic Equations</li>
@@ -110,6 +112,7 @@ permalink: /professional_activities/
     <li>Proceedings of the Edinburgh Mathematical Society</li>
     <li>Proceedings of the Royal Society of Edinburgh Section A: Mathematical and Physical Sciences</li>
     <li>Qualitative Theory of Dynamical Systems</li>
+    <li>Rendi del Circolo Mat di Palermo Series 2</li>
     <li>Rocky Mountain Journal of Mathematics</li>
     <li>SIAM Journal on Imaging Sciences</li>
     <li>Symmetry</li>
