@@ -604,11 +604,13 @@ Stochastic Analysis</em>. Vol. 7: No. 3, Article 3. <strong>(2026)</strong>.
     <li>Georgian Mathematical Journal</li>
     <li>International Journal of Differential Equations</li>
     <li>Integral Transforms and Special Functions</li>
+    <li>Inverse Prroblems</li>
     <li>Journal of Mathematics</li>
     <li>Journal of Mathematical Physics</li>
     <li>Journal of Nonlinear Mathematical Physics</li>
     <li>Journal of Advances in Mathematics</li>
     <li>Journal of Advances in Mathematics and Computer Science</li>
+    <li>Journal of Applied Analysis</li>
     <li>Journal of Inequalities and Applications</li>
     <li>Journal of Nonlinear Functional Analysis</li>
     <li>Journal of Elliptic and Parabolic Equations</li>
@@ -623,6 +625,7 @@ Stochastic Analysis</em>. Vol. 7: No. 3, Article 3. <strong>(2026)</strong>.
     <li>Proceedings of the Edinburgh Mathematical Society</li>
     <li>Proceedings of the Royal Society of Edinburgh Section A: Mathematical and Physical Sciences</li>
     <li>Qualitative Theory of Dynamical Systems</li>
+    <li>Rendi del Circolo Mat di Palermo Series 2</li>
     <li>Rocky Mountain Journal of Mathematics</li>
     <li>SIAM Journal on Imaging Sciences</li>
     <li>Symmetry</li>
@@ -665,4 +668,4 @@ Stochastic Analysis</em>. Vol. 7: No. 3, Article 3. <strong>(2026)</strong>.
 - Competent at: Python, MATLAB, SPSS.
 ---
 
-_Auto-generated from **avcixm/academicprofile** — build `88b3780` on 2026-12-14 03:55 UTC_
+_Auto-generated from **avcixm/academicprofile** — build `3ff4758` on 2026-12-19 20:01 UTC_
