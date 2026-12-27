@@ -303,7 +303,7 @@ Stochastic Analysis</em>. Vol. 7: No. 3, Article 3. <strong>(2026)</strong>.
 
 
   <ol>
-    <li>An energy-matrix approach for coupled $p(x)$-Laplacian Dirichlet systems. Under review.</li>
+    <li>An energy-matrix approach for coupled p(x)-Laplacian Dirichlet systems. Under review.</li>
     <li>Geometric and stochastic framework for a regularized p(x)-Laplacian. Under review.</li>
     <li>Positive normalized solutions for a singular regularized p(x)-Laplacian Dirichlet problem. Under review.</li>
     <li>A Topological approach to singular double-phase equations with variable exponents. Under review.</li>
@@ -669,4 +669,4 @@ Stochastic Analysis</em>. Vol. 7: No. 3, Article 3. <strong>(2026)</strong>.
 - Competent at: Python, MATLAB, SPSS.
 ---
 
-_Auto-generated from **avcixm/academicprofile** — build `8b8cfeb` on 2026-12-27 04:51 UTC_
+_Auto-generated from **avcixm/academicprofile** — build `39895cb` on 2026-12-27 04:51 UTC_
